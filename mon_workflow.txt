@@ -1,0 +1,10 @@
+1. Introduction du problème
+2. Chargement des données
+3. EDA
+4. Nettoyage
+5. Feature Engineering
+6. Encoding
+7. Baseline Model
+8. Hyperparameter Tuning
+9. Analyse des erreurs
+10. Conclusion & limites
